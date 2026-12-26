@@ -7,8 +7,10 @@ partner piece valuation, clock-aware stalling ("sitting"), a 4-instance match
 harness, pluggable opponents, and a reproducible gauntlet with Elo statistics.
 
 Engine repository: <https://github.com/tungsten-org-git/tungsten-bughouse-engine>
-(separate from the web app). Browser app: <https://github.com/tungsten-org-git/tungsten-bughouse>
-and <https://tungsten-org-git.github.io/tungsten-bughouse/>.
+(separate from the web app). Browser app:
+<https://github.com/tungsten-org-git/tungsten-bughouse>, live on the suite site
+<https://tungsten-suite.tungsten-org.workers.dev/bughouse/> and on GitHub Pages
+<https://tungsten-org-git.github.io/tungsten-bughouse/>.
 
 License: **GNU GPL v3** (see `LICENSE`). Dependencies are GPLv3-compatible:
 

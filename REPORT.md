@@ -173,13 +173,12 @@ and MCTS-lite bots are included.
 * Browser app: mirrored from the existing Hugging Face Space to
   `tungsten-org-git/tungsten-bughouse` on GitHub. GitHub Pages is enabled and
   returned HTTP 200 at <https://tungsten-org-git.github.io/tungsten-bughouse/>.
-* Suite site: a **Tungsten Bughouse** card and GitHub/engine links were added
-  to `tungsten-site/index.html`, and the site source was pushed to both the
-  GitHub and Hugging Face mirrors (commit `1e8e321`). The live Cloudflare
-  Workers site was not redeployed because this environment has no Cloudflare
-  deployment credentials. A check of
-  <https://tungsten-suite.tungsten-org.workers.dev/> after the push still did
-  not show the card, so the public live site needs its normal deploy step.
+* Suite site: a **Tungsten Bughouse** card, `/bughouse/` app copy and
+  `/downloads/tungsten-bughouse.html` offline build were added. The site was
+  deployed to Cloudflare Workers (version `ddc5ed4a-a6a9-40f4-8321-97576957fad4`)
+  and the source was pushed to both GitHub and Hugging Face mirrors. The live
+  card and links were verified after deployment. The four existing app pages
+  and their download files kept the same content hashes as before the deploy.
 
 ## Limits
 
