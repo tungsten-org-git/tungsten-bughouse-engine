@@ -1,0 +1,35 @@
+# Engine binaries and networks are fetched, not committed.
+engine/fairy-stockfish
+engine/*.nnue
+engine/*.nn.gz
+engine/*.bin
+engine/*.exe
+
+# Local scratch clones and scratch results.
+.work/
+__pycache__/
+*.pyc
+results/tmp_*.json
+results/check_*.jsonl
+results/check_*.log
+results/check_*_summary.json
+results/quick*.jsonl
+results/quick*.log
+results/quick*_summary.json
+results/validate_*.jsonl
+results/validate_*.log
+results/validate_*_summary.json
+results/val_*.jsonl
+results/val_*.log
+results/val_*_summary.json
+results/final_abl_nostall_partial_failed.jsonl
+results/spsa_run1*.jsonl
+results/spsa_run1*.log
+results/spsa_run1_selected_weights.json
+results/spsa_smoke.jsonl
+
+# Python tooling.
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/

@@ -1,0 +1,35 @@
+{
+  "archetypes": {
+    "diverse": {
+      "base_elo": 532.5259198273794,
+      "cand_elo": 638.1984887302294,
+      "combined_err_95": 281.7503668757581,
+      "delta_elo": 105.67256890285,
+      "regressed": false,
+      "significant_regression": false
+    },
+    "fsf_baseline": {
+      "base_elo": 0.0,
+      "cand_elo": 20.664068958544775,
+      "combined_err_95": 95.78336978757443,
+      "delta_elo": 20.664068958544775,
+      "regressed": false,
+      "significant_regression": false
+    },
+    "human_proxy": {
+      "base_elo": 438.3001389923272,
+      "cand_elo": 532.5259198273794,
+      "combined_err_95": 212.0349099424809,
+      "delta_elo": 94.2257808350522,
+      "regressed": false,
+      "significant_regression": false
+    }
+  },
+  "baseline_config": "abl_nocf",
+  "candidate_config": "full",
+  "improves_and_no_regression": true,
+  "no_class_regressed": true,
+  "robust_delta": 48.12768632549205,
+  "weighted_delta_elo": 75.59130369243934,
+  "weighted_delta_err_95": 123.1405845776056
+}

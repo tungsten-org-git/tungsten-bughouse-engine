@@ -1,0 +1,16 @@
+Fairy-Stockfish bughouse search core
+====================================
+Source: https://github.com/fairy-stockfish/Fairy-Stockfish
+Commit: 4779441312a5ddfbee5e340ce46a6b95d23cd421 (2026-12-04)
+Build:  make -j2 build ARCH=x86-64-modern  (GCC 13.3.0, Linux x86-64)
+Binary: engine/fairy-stockfish (reports id name Fairy-Stockfish 261226)
+sha256(engine/fairy-stockfish) = 56a5e59ba86c4e9b8400f5741437f0ab0f0eeb44f04faa6a8730b596d29f9e5e
+
+NNUE:   bughouse-cd8cceab93fe.nnue
+URL:    https://drive.google.com/u/0/uc?id=1qZVSzm5G_KRc33YCqmsPM6Ayxo3CI4ME&export=download
+sha256(engine/bughouse-cd8cceab93fe.nnue) = cd8cceab93fed185b79932414d1a0823f40e15a09ca9776ceab7c9c5272ddc13
+
+Note: the 2021 "Fairy-Stockfish 14 LB" release binary predates the FSF
+bughouse two-board features used here (promoted-piece '~' FEN markers in
+bughouse FEN). We therefore build the current pinned upstream source.
+Both Fairy-Stockfish and this project are GPLv3.

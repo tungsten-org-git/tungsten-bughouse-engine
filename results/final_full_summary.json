@@ -1,0 +1,115 @@
+{
+  "archetype_weights": {
+    "diverse": 0.3,
+    "fsf_baseline": 0.3,
+    "human_proxy": 0.4
+  },
+  "configs": {
+    "full": {
+      "archetypes": {
+        "diverse": {
+          "avg_hero_remaining_ms": 2432.3034122648846,
+          "avg_opp_remaining_ms": 3769.3348478901153,
+          "avg_total_plies": 44.12,
+          "avg_wall_ms": 1567.4686637100149,
+          "draws": 0,
+          "elo": 638.1984887302294,
+          "elo_ci_high": 902.8380225492524,
+          "elo_ci_low": 449.3188414735565,
+          "elo_err": 226.75959053784794,
+          "games": 100,
+          "hero_agent_errors": 0,
+          "hero_illegal": 0,
+          "hero_timeouts": 0,
+          "losses": 2,
+          "opp_agent_errors": 0,
+          "opp_fallbacks": 0,
+          "opp_illegal": 0,
+          "opp_timeouts": 0,
+          "reasons": {
+            "checkmate": 100
+          },
+          "score_rate": 0.98,
+          "win_rate": 0.98,
+          "wins": 98
+        },
+        "fsf_baseline": {
+          "avg_hero_remaining_ms": 1590.8766868999594,
+          "avg_opp_remaining_ms": 3684.8459164850337,
+          "avg_total_plies": 116.26,
+          "avg_wall_ms": 5378.671360480003,
+          "draws": 0,
+          "elo": 20.664068958544775,
+          "elo_ci_high": 88.66055227393772,
+          "elo_ci_low": -46.918142941880426,
+          "elo_err": 67.78934760790908,
+          "games": 100,
+          "hero_agent_errors": 0,
+          "hero_illegal": 0,
+          "hero_timeouts": 0,
+          "losses": 47,
+          "opp_agent_errors": 0,
+          "opp_fallbacks": 0,
+          "opp_illegal": 0,
+          "opp_timeouts": 0,
+          "reasons": {
+            "checkmate": 100
+          },
+          "score_rate": 0.53,
+          "win_rate": 0.53,
+          "wins": 53
+        },
+        "human_proxy": {
+          "avg_hero_remaining_ms": 2285.600886539902,
+          "avg_opp_remaining_ms": 4112.18649632009,
+          "avg_total_plies": 107.23,
+          "avg_wall_ms": 3894.0224862599825,
+          "draws": 0,
+          "elo": 532.5259198273794,
+          "elo_ci_high": 719.306975238609,
+          "elo_ci_low": 384.86201813067566,
+          "elo_err": 167.22247855396665,
+          "games": 100,
+          "hero_agent_errors": 0,
+          "hero_illegal": 0,
+          "hero_timeouts": 0,
+          "losses": 4,
+          "opp_agent_errors": 0,
+          "opp_fallbacks": 0,
+          "opp_illegal": 0,
+          "opp_timeouts": 0,
+          "reasons": {
+            "checkmate": 100
+          },
+          "score_rate": 0.96,
+          "win_rate": 0.96,
+          "wins": 96
+        }
+      },
+      "games": 300,
+      "robust_objective": 215.6666020980644,
+      "weighted_elo": 410.66913523758404,
+      "weighted_elo_err": 97.54750049538404,
+      "weights_used": {
+        "clock_margin_buffer_ms": 120.0,
+        "latency_buffer_ms": 300.0,
+        "multipv": 4,
+        "need_capture_cp": 150.0,
+        "need_eval_cp": -50.0,
+        "stall_enabled": true,
+        "stall_feed_cp": 200.0,
+        "stall_max_ms": 1000.0,
+        "stall_min_ms": 60.0,
+        "stall_time_adv_min_cp": -50.0,
+        "stall_time_adv_ms": 700.0,
+        "stall_win_cp": 200.0,
+        "w_cap": 1.0,
+        "w_risk": 1.0,
+        "window_cp": 150.0
+      },
+      "worst_archetype": "fsf_baseline",
+      "worst_elo": 20.664068958544775
+    }
+  },
+  "generated_at": 1798316738.0501826
+}

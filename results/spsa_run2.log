@@ -1,0 +1,11 @@
+TUNE SPSA iterations=2 games/archetype=6 seed=20261226 archetypes=['human_proxy', 'fsf_baseline', 'diverse'] workers=2 tc=3000+80ms
+[spsa] iter 0 base   obj=+156.0 weighted=+311.9 worst=+0.0 (fsf_baseline) human_proxy:6-0-0@+446 fsf_baseline:3-3-0@+0 diverse:6-0-0@+446 elapsed=49s
+[spsa] iter 1 plus   obj=+222.3 weighted=+342.5 worst=+102.1 (fsf_baseline) human_proxy:6-0-0@+446 fsf_baseline:4-2-0@+102 diverse:6-0-0@+446 elapsed=51s
+[spsa] iter 1 minus  obj=+156.0 weighted=+311.9 worst=+0.0 (fsf_baseline) human_proxy:6-0-0@+446 fsf_baseline:3-3-0@+0 diverse:6-0-0@+446 elapsed=49s
+[spsa] iter 2 plus   obj=+178.3 weighted=+254.6 worst=+102.1 (fsf_baseline) human_proxy:5-1-0@+226 fsf_baseline:4-2-0@+102 diverse:6-0-0@+446 elapsed=51s
+[spsa] iter 2 minus  obj=+123.0 weighted=+245.9 worst=+0.0 (fsf_baseline) human_proxy:6-0-0@+446 fsf_baseline:3-3-0@+0 diverse:5-1-0@+226 elapsed=49s
+[spsa] iter 3 final  obj=+178.3 weighted=+254.6 worst=+102.1 (fsf_baseline) human_proxy:5-1-0@+226 fsf_baseline:4-2-0@+102 diverse:6-0-0@+446 elapsed=49s
+[spsa] selected x={'w_cap': 0.65, 'w_risk': 0.65, 'window_cp': 113.6, 'stall_feed_cp': 141.2, 'stall_time_adv_ms': 952.0} screening_obj=+222.3 (baseline +156.0)
+selected weights: {"clock_margin_buffer_ms": 120.0, "latency_buffer_ms": 300.0, "multipv": 4, "need_capture_cp": 150.0, "need_eval_cp": -50.0, "stall_enabled": true, "stall_feed_cp": 141.2, "stall_max_ms": 1000.0, "stall_min_ms": 60.0, "stall_time_adv_min_cp": -50.0, "stall_time_adv_ms": 952.0, "stall_win_cp": 200.0, "w_cap": 0.65, "w_risk": 0.65, "window_cp": 113.6}
+wrote results/spsa_run2.jsonl and results/spsa_run2_selected_weights.json
+TUNE_EXIT=0
